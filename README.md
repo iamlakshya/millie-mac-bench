@@ -32,14 +32,20 @@ Decode was a median 21 tok/s (12 to 27) for replies of at least 50 tokens. Peak 
 Prompt reading speed varies a lot between runs, so compare settings only with repeated runs.
 Long-context findings and settings are in [docs/long-context.md](docs/long-context.md).
 
-## Run it
+## Use it
 
 ```sh
-cd ~/models/millie-runtime/millie-runtime-0.4.0-macos-arm64
-MILLIE_FLASH_CACHE_GIB=4 python3 bin/millie-chat ~/models/Millie-Qwen4-35B-A3B-Q4
+./start.sh                      # leave open; serves http://127.0.0.1:28297/v1
+python3 chat.py [files...]      # terminal chat, in a second window
+cd ~/Developer/some-project && pi   # coding agent
 ```
 
-Then, from this repo:
+Pi 1.12.0 (`npm install -g --ignore-scripts @earendil-works/pi-coding-agent@1.12.0`) uses the files in `pi/`, copied to `~/.pi/agent/`.
+It fixed a one-line bug in a small test project and ran the tests in 46 s (`logs/pi-bugfix.jsonl`).
+
+## Rerun the tests
+
+Start the server, except for `eval.py --check`. Then, from this repo:
 
 ```sh
 python3 eval.py --check     # download questions, validate the graders, no model needed
@@ -53,7 +59,9 @@ Generated code runs under `sandbox-exec` with network, file writes and `/Users` 
 
 - `eval.py`, `recheck.py`: quality and speed evaluation, and the rerun of cut-off answers
 - `bench.py`: first smoke test
-- `tune.py`: prompt reading speed by mode and size
-- `results.jsonl`: every answer from the evaluation
+- `tune.py`, `small.py`, `ladder.py`, `rows.py`: prompt reading speed and long-context tests
+- `regress.py`: compares wide prefill with the default, item by item
+- `results.jsonl`, `results-wide.jsonl`: every answer, default and wide prefill
+- `pi/`: Pi settings
 - `logs/`: raw output
 - `patches/`: experimental runtime change

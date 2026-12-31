@@ -1,0 +1,11 @@
+{
+  "defaultProvider": "millie",
+  "defaultModel": "llmsforall/Millie-Qwen4-35B-A3B-Q4",
+  "defaultThinkingLevel": "off",
+  "httpIdleTimeoutMs": 1800000,
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 4096,
+    "keepRecentTokens": 4000
+  }
+}

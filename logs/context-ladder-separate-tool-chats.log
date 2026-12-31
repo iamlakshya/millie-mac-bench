@@ -1,0 +1,7 @@
+size=4264 +4264 ttft=48.93s dec=28.1 codes=1/1
+   tool=PASS cached=385 ttft=43.54s
+size=7869 +3610 ttft=41.79s dec=16.4 codes=2/2
+   tool=PASS cached=385 ttft=81.72s
+size=11873 +4009 ttft=81.66s dec=14.2 codes=3/3
+   tool=PASS cached=385 ttft=160.83s
+size=15889 +4021 ttft=83.25s dec=15.7 codes=4/4

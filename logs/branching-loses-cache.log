@@ -1,0 +1,9 @@
+base 3002 26.85
+auto +187 ttft=9.01 dec=16.4 out=100
+wide +3169 ttft=28.8 dec=12.3 out=100
+wide +3169 ttft=29.14 dec=10.5 out=92
+auto +3170 ttft=28.94 dec=13.4 out=100
+auto +3415 ttft=31.36 dec=14.2 out=100
+wide +3413 ttft=31.64 dec=11.3 out=100
+wide +3415 ttft=31.53 dec=12.8 out=100
+auto +3415 ttft=32.77 dec=12.8 out=100

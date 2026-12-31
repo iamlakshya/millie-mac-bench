@@ -1,0 +1,12 @@
+size=4259 +3874 ttft=19.39s dec=25.7 codes=1/1
+   tool=PASS +35 ttft=5.44s
+size=7905 +3621 ttft=22.35s dec=20.6 codes=2/2
+   tool=PASS +41 ttft=1.68s
+size=11886 +3950 ttft=65.36s dec=12.6 codes=3/3
+   tool=PASS +47 ttft=3.11s
+size=15918 +3995 ttft=76.13s dec=17.0 codes=4/4
+   tool=PASS +53 ttft=3.54s
+size=23994 +8033 ttft=160.03s dec=20.1 codes=5/5
+   tool=PASS +60 ttft=4.31s
+size=31963 +7919 ttft=167.66s dec=15.9 codes=6/6
+   tool=PASS +66 ttft=3.59s

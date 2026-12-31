@@ -2,3 +2,5 @@ wide:4000          p=4042 ttft=18.64s 217t/s dec=18.5 recall=True | +1102 new: t
 narrow:4000        p=4040 ttft=138.94s 29t/s dec=14.0 recall=True | +1098 new: ttft=44.32s 25t/s cached=4035
 auto:4000          p=4054 ttft=33.3s 122t/s dec=11.0 recall=True | +1102 new: ttft=11.97s 92t/s cached=4049
 wide:4000          p=4040 ttft=34.82s 116t/s dec=10.9 recall=True | +1078 new: ttft=14.95s 72t/s cached=4035
+auto:12000         p=12214 ttft=170.51s 72t/s dec=12.6 recall=True | +1111 new: ttft=30.6s 36t/s cached=12209
+wide:12000         p=12220 ttft=157.67s 78t/s dec=10.5 recall=True | +1107 new: ttft=25.36s 44t/s cached=12215

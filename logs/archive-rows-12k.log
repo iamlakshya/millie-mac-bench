@@ -1,0 +1,12 @@
+rows=512           p=12223 ttft=125.63s 97t/s dec=10.0 recall=True | +1095 new: ttft=15.89s 69t/s cached=12218
+   peak=4254MB swap 1044->1044MB
+rows=0             p=12250 ttft=165.6s 74t/s dec=11.4 recall=True | +1099 new: ttft=25.78s 43t/s cached=12245
+   peak=4160MB swap 1044->1044MB
+rows=256           p=12247 ttft=143.83s 85t/s dec=12.4 recall=True | +1094 new: ttft=17.92s 61t/s cached=12242
+   peak=4126MB swap 1044->1044MB
+rows=512           p=12237 ttft=139.08s 88t/s dec=11.1 recall=True | +1102 new: ttft=17.13s 64t/s cached=12232
+   peak=4329MB swap 1044->1044MB
+rows=0             p=12259 ttft=171.84s 71t/s dec=10.8 recall=True | +1084 new: ttft=27.58s 39t/s cached=12254
+   peak=4134MB swap 1044->1044MB
+rows=256           p=12236 ttft=173.83s 70t/s dec=10.2 recall=True | +1091 new: ttft=19.49s 56t/s cached=12231
+   peak=4261MB swap 1044->1044MB
