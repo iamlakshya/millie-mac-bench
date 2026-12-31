@@ -1,0 +1,123 @@
+speed_500  p=508 cached=13 out=104 ttft=12.35 dec=20.2 stop
+speed_500_followup  p=633 cached=503 out=128 ttft=4.03 dec=27.1 length
+speed_2000  p=1999 cached=13 out=89 ttft=8.77 dec=17.1 stop
+speed_2000_followup  p=2109 cached=1994 out=128 ttft=4.33 dec=22.1 length
+speed_4000  p=3993 cached=13 out=83 ttft=18.87 dec=16.8 stop
+speed_4000_followup  p=4097 cached=3988 out=121 ttft=4.43 dec=26.5 stop
+speed_8000  p=8074 cached=13 out=128 ttft=48.27 dec=16.9 length
+speed_8000_followup  p=8223 cached=8069 out=128 ttft=7.23 dec=19.0 length
+tool_0 PASS p=387 cached=0 out=26 ttft=13.25 dec=23.9 tool_calls
+tool_1 PASS p=387 cached=368 out=26 ttft=2.48 dec=33.3 tool_calls
+tool_2 PASS p=388 cached=368 out=26 ttft=2.48 dec=32.4 tool_calls
+tool_3 PASS p=388 cached=368 out=35 ttft=2.1 dec=23.7 tool_calls
+tool_4 PASS p=404 cached=368 out=61 ttft=3.07 dec=13.5 tool_calls
+tool_5 PASS p=386 cached=368 out=30 ttft=2.45 dec=46.7 tool_calls
+tool_6 PASS p=386 cached=368 out=8 ttft=2.02 dec=18.3 stop
+tool_7 PASS p=389 cached=368 out=12 ttft=2.28 dec=18.2 stop
+if_0 PASS p=32 cached=13 out=7 ttft=2.07 dec=14.6 stop
+if_1 PASS p=40 cached=13 out=13 ttft=2.36 dec=29.2 stop
+if_2 PASS p=46 cached=13 out=27 ttft=2.47 dec=12.4 stop
+if_3 PASS p=39 cached=13 out=55 ttft=2.32 dec=12.1 stop
+if_4 PASS p=40 cached=13 out=7 ttft=2.25 dec=23.2 stop
+if_5 PASS p=41 cached=13 out=21 ttft=2.31 dec=7.0 stop
+if_6 PASS p=39 cached=13 out=6 ttft=2.34 dec=12.8 stop
+if_7 PASS p=39 cached=13 out=142 ttft=2.31 dec=13.4 stop
+mmlu_10476 FAIL p=107 cached=13 out=16 ttft=4.51 dec=6.6 length
+mmlu_1824 PASS p=79 cached=13 out=1 ttft=3.27 dec=0 stop
+mmlu_409 PASS p=104 cached=13 out=16 ttft=4.75 dec=15.2 length
+mmlu_12149 PASS p=334 cached=13 out=1 ttft=13.11 dec=0 stop
+mmlu_4506 PASS p=86 cached=13 out=1 ttft=3.8 dec=0 stop
+mmlu_4012 PASS p=82 cached=13 out=3 ttft=4.08 dec=10.3 stop
+mmlu_3657 PASS p=115 cached=13 out=1 ttft=5.49 dec=0 stop
+mmlu_2286 FAIL p=98 cached=13 out=1 ttft=4.86 dec=0 stop
+mmlu_12066 PASS p=283 cached=13 out=1 ttft=11.49 dec=0 stop
+mmlu_1679 PASS p=70 cached=13 out=1 ttft=3.29 dec=0 stop
+mmlu_11087 PASS p=293 cached=13 out=1 ttft=11.63 dec=0 stop
+mmlu_12135 PASS p=528 cached=13 out=16 ttft=5.51 dec=16.3 length
+mmlu_8935 FAIL p=131 cached=13 out=1 ttft=6.55 dec=0 stop
+mmlu_1424 PASS p=148 cached=13 out=16 ttft=6.86 dec=27.0 length
+mmlu_9674 PASS p=67 cached=13 out=1 ttft=3.12 dec=0 stop
+mmlu_6912 PASS p=124 cached=13 out=16 ttft=5.72 dec=12.2 length
+mmlu_520 PASS p=97 cached=13 out=1 ttft=4.02 dec=0 stop
+mmlu_488 PASS p=64 cached=13 out=1 ttft=3.31 dec=0 stop
+mmlu_1535 PASS p=110 cached=13 out=3 ttft=5.58 dec=8.9 stop
+mmlu_3582 FAIL p=74 cached=13 out=1 ttft=3.4 dec=0 stop
+mmlu_3811 PASS p=77 cached=13 out=1 ttft=4.08 dec=0 stop
+mmlu_8279 PASS p=83 cached=13 out=1 ttft=3.63 dec=0 stop
+mmlu_9863 FAIL p=79 cached=13 out=1 ttft=4.18 dec=0 stop
+mmlu_434 PASS p=91 cached=13 out=1 ttft=3.87 dec=0 stop
+mmlu_9195 PASS p=134 cached=13 out=1 ttft=6.14 dec=0 stop
+mmlu_3257 FAIL p=173 cached=13 out=16 ttft=7.81 dec=9.7 length
+mmlu_11731 FAIL p=255 cached=13 out=1 ttft=10.17 dec=0 stop
+mmlu_10647 PASS p=234 cached=13 out=1 ttft=9.5 dec=0 stop
+mmlu_11490 FAIL p=246 cached=13 out=16 ttft=10.19 dec=13.5 length
+mmlu_8928 PASS p=142 cached=13 out=1 ttft=6.88 dec=0 stop
+mmlu_6873 PASS p=106 cached=13 out=16 ttft=5.46 dec=14.0 length
+mmlu_3611 PASS p=63 cached=13 out=1 ttft=3.06 dec=0 stop
+mmlu_7359 PASS p=100 cached=13 out=16 ttft=5.07 dec=26.2 length
+mmlu_9654 PASS p=169 cached=13 out=16 ttft=7.41 dec=18.6 length
+mmlu_4557 PASS p=145 cached=13 out=1 ttft=6.95 dec=0 stop
+mmlu_13261 PASS p=157 cached=13 out=1 ttft=7.21 dec=0 stop
+mmlu_106 PASS p=78 cached=13 out=8 ttft=3.6 dec=9.4 stop
+mmlu_12432 PASS p=148 cached=13 out=16 ttft=6.63 dec=20.0 length
+mmlu_13202 FAIL p=266 cached=13 out=1 ttft=11.31 dec=0 stop
+mmlu_2615 FAIL p=100 cached=13 out=1 ttft=4.79 dec=0 stop
+he_108 PASS p=176 cached=13 out=204 ttft=7.87 dec=23.9 stop
+he_87 PASS p=319 cached=13 out=338 ttft=13.21 dec=25.0 stop
+he_71 PASS p=170 cached=13 out=203 ttft=7.85 dec=24.7 stop
+he_39 PASS p=150 cached=13 out=248 ttft=7.25 dec=24.6 stop
+he_55 PASS p=103 cached=13 out=96 ttft=4.89 dec=22.6 stop
+he_86 PASS p=182 cached=13 out=158 ttft=8.29 dec=24.1 stop
+he_26 PASS p=132 cached=13 out=133 ttft=6.43 dec=25.5 stop
+he_23 PASS p=90 cached=13 out=52 ttft=4.12 dec=18.0 stop
+he_97 FAIL p=164 cached=13 out=138 ttft=7.8 dec=23.5 stop
+he_24 PASS p=98 cached=13 out=85 ttft=4.54 dec=20.5 stop
+he_91 PASS p=157 cached=13 out=175 ttft=7.45 dec=22.5 stop
+he_88 PASS p=258 cached=13 out=265 ttft=11.54 dec=25.0 stop
+he_67 PASS p=273 cached=13 out=270 ttft=12.25 dec=24.5 stop
+he_11 PASS p=130 cached=13 out=112 ttft=6.61 dec=25.0 stop
+he_117 PASS p=234 cached=13 out=265 ttft=11.2 dec=24.3 stop
+he_137 PASS p=191 cached=13 out=214 ttft=9.05 dec=23.2 stop
+he_31 PASS p=158 cached=13 out=192 ttft=7.69 dec=24.1 stop
+he_96 PASS p=207 cached=13 out=293 ttft=9.65 dec=24.4 stop
+he_20 PASS p=215 cached=13 out=267 ttft=10.03 dec=24.6 stop
+he_141 PASS p=266 cached=13 out=333 ttft=12.41 dec=22.8 stop
+he_75 PASS p=129 cached=13 out=229 ttft=6.64 dec=23.9 stop
+he_92 PASS p=183 cached=13 out=183 ttft=8.88 dec=21.4 stop
+he_49 PASS p=166 cached=13 out=133 ttft=8.13 dec=22.9 stop
+he_17 PASS p=221 cached=13 out=232 ttft=9.92 dec=23.9 stop
+he_150 PASS p=136 cached=13 out=143 ttft=6.86 dec=22.9 stop
+gsm_466 PASS p=93 cached=13 out=99 ttft=4.93 dec=22.5 stop
+gsm_592 PASS p=111 cached=13 out=94 ttft=5.82 dec=19.9 stop
+gsm_163 FAIL p=99 cached=13 out=340 ttft=5.45 dec=18.3 stop
+gsm_476 PASS p=90 cached=13 out=66 ttft=5.11 dec=18.8 stop
+gsm_206 PASS p=121 cached=13 out=87 ttft=6.22 dec=20.2 stop
+gsm_778 PASS p=126 cached=13 out=95 ttft=6.86 dec=19.8 stop
+gsm_569 PASS p=110 cached=13 out=59 ttft=6.18 dec=17.5 stop
+gsm_928 PASS p=120 cached=13 out=91 ttft=6.6 dec=20.9 stop
+gsm_1301 PASS p=121 cached=13 out=141 ttft=6.42 dec=19.6 stop
+gsm_747 PASS p=101 cached=13 out=124 ttft=5.69 dec=20.8 stop
+gsm_333 PASS p=124 cached=13 out=146 ttft=6.75 dec=21.9 stop
+gsm_758 PASS p=70 cached=13 out=49 ttft=3.56 dec=14.9 stop
+gsm_727 PASS p=123 cached=13 out=117 ttft=6.72 dec=19.3 stop
+gsm_429 PASS p=86 cached=13 out=54 ttft=4.97 dec=20.1 stop
+gsm_546 PASS p=95 cached=13 out=102 ttft=5.42 dec=18.8 stop
+gsm_146 PASS p=125 cached=13 out=99 ttft=6.56 dec=21.2 stop
+gsm_1247 PASS p=133 cached=13 out=54 ttft=6.88 dec=12.9 stop
+gsm_1300 PASS p=90 cached=13 out=101 ttft=5.17 dec=19.4 stop
+gsm_350 PASS p=121 cached=13 out=91 ttft=6.62 dec=20.5 stop
+gsm_1093 PASS p=106 cached=13 out=231 ttft=6.04 dec=18.9 stop
+gsm_501 PASS p=105 cached=13 out=81 ttft=5.76 dec=20.6 stop
+gsm_334 PASS p=99 cached=13 out=48 ttft=5.6 dec=15.9 stop
+gsm_946 PASS p=87 cached=13 out=53 ttft=4.8 dec=20.6 stop
+gsm_777 PASS p=134 cached=13 out=208 ttft=7.13 dec=20.3 stop
+gsm_552 PASS p=112 cached=13 out=132 ttft=6.11 dec=21.9 stop
+
+SUMMARY
+tools 8 / 8 failed: [] truncated: 0
+instructions 8 / 8 failed: [] truncated: 0
+mmlu 30 / 40 failed: ['mmlu_10476', 'mmlu_2286', 'mmlu_8935', 'mmlu_3582', 'mmlu_9863', 'mmlu_3257', 'mmlu_11731', 'mmlu_11490', 'mmlu_13202', 'mmlu_2615'] truncated: 11
+humaneval 24 / 25 failed: ['he_97'] truncated: 0
+gsm8k 24 / 25 failed: ['gsm_163'] truncated: 0
+median decode 21.2 range 12.1 27.1
+peak footprint MB, swap MB [4470.0, 1424.12] seconds 1208

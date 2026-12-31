@@ -1,0 +1,33 @@
+--- a/tools/millie2/apple/flash/Session.mm
++++ b/tools/millie2/apple/flash/Session.mm
+@@ -84,6 +84,16 @@
+ // Macs with 24 GB or more keep the profile's expert slots on long prompts and
+ // prefill the streamed archive in wider batches. iPhones, iPads and smaller
+ // Macs keep the bounded defaults.
++// Local experiment: archive prefill batch rows on Macs below 24 GiB (0 = stock).
++int archiveRowsOverride() {
++    static const int value=[]{
++        const char *text=getenv("MILLIE_FLASH_ARCHIVE_ROWS");
++        const int rows=text ? atoi(text) : 0;
++        return rows==128 || rows==256 || rows==512 ? rows : 0;
++    }();
++    return value;
++}
++
+ bool highMemoryMac() {
+ #if TARGET_OS_IOS
+     return false;
+@@ -1282,11 +1292,11 @@
+ #endif
+     const int archivePrefillWidth=layerArchive ? layerWindowRows : benchmarkArchiveWidth ? benchmarkArchiveWidth : relativeArchive ?
+         (uncachedTokens<=192 ? 192 : uncachedTokens<512 ? 256 : uncachedTokens<1024 ? 512 : 1024) :
+-        compactArchive ? (TARGET_OS_IOS?1024:512) : highMemoryMac() ? 512 : reused>=65536 ? 256 : 64;
++        compactArchive ? (TARGET_OS_IOS?1024:512) : highMemoryMac() ? 512 : archiveRowsOverride() ? archiveRowsOverride() : reused>=65536 ? 256 : 64;
+     // A high-memory Mac still takes the wide path for a 64-row suffix and
+     // submits the rest of a larger one in batches of up to 512 rows.
+     const int minArchiveRows=layerArchive ? 2048 : relativeArchive ? std::max(64,archivePrefillWidth-63) :
+-        highMemoryMac() && !compactArchive && !benchmarkArchiveWidth ? 64 : archivePrefillWidth;
++        (highMemoryMac() || archiveRowsOverride()) && !compactArchive && !benchmarkArchiveWidth ? 64 : archivePrefillWidth;
+     const bool wideArchive=wideQ8Prefill && !_compactExpertBanks && ids.size()>=8192+minArchiveRows &&
+         ids.size()-std::max(reused,size_t(8192))>=minArchiveRows;
+     const bool tunedArchive=benchmarkArchiveWidth && wideArchive && compactArchive;
