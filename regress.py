@@ -1,10 +1,26 @@
-"""Rerun the quality suite against the running server and compare item by item with results.jsonl."""
-import json, eval as E
+"""Rerun the quality suite on the running server and compare it with results.jsonl. Usage: regress.py <new-output.jsonl>"""
+
+import json
+import sys
 from pathlib import Path
-base={r["id"]:r for r in map(json.loads,open("results.jsonl")) if r["ok"] is not None}
-E.OUT=Path(__file__).parent/"results-wide.jsonl"; E.done={json.loads(l)["id"] for l in E.OUT.open()} if E.OUT.exists() else set()
+
+import eval as E
+
+BASELINE = E.OUT
+if len(sys.argv) != 2:
+    sys.exit(__doc__)
+E.OUT = Path(sys.argv[1])
+if E.OUT.exists():
+    sys.exit(f"{E.OUT} already exists. Use a new file so every question is asked again.")
+E.done = set()
 E.quality(*E.load())
-new={r["id"]:r for r in map(json.loads,E.OUT.open())}
+
+base = {r["id"]: r for r in map(json.loads, BASELINE.open()) if r["ok"] is not None}
+new = {r["id"]: r for r in map(json.loads, E.OUT.open())}
 print("\nSUMMARY")
-for s in dict.fromkeys(r["suite"] for r in base.values()):
-    ids=[i for i in base if base[i]["suite"]==s]; print(s,"default",sum(base[i]["ok"] for i in ids),"wide",sum(new[i]["ok"] for i in ids),"/",len(ids),"lost",[i for i in ids if base[i]["ok"] and not new[i]["ok"]],"gained",[i for i in ids if new[i]["ok"] and not base[i]["ok"]])
+for suite in dict.fromkeys(r["suite"] for r in base.values()):
+    ids = [i for i in base if base[i]["suite"] == suite]
+    lost = [i for i in ids if base[i]["ok"] and not new[i]["ok"]]
+    gained = [i for i in ids if new[i]["ok"] and not base[i]["ok"]]
+    passed = [sum(rows[i]["ok"] for i in ids) for rows in (base, new)]
+    print(suite, "before", passed[0], "now", passed[1], "/", len(ids), "lost", lost, "gained", gained)

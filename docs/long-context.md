@@ -34,7 +34,7 @@ By default, fewer than 512 unread tokens use the slow narrow mode. Growing conve
 
 ## Regression check for wide
 
-Same 106 questions, temperature 0 (`regress.py`). No question that passed by default failed with wide.
+Same 106 questions, temperature 0 (`regress.py`, answers in `results-wide.jsonl`). No question that passed by default failed with wide.
 
 | Suite | Default | Wide |
 |---|---|---|

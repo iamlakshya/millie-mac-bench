@@ -50,6 +50,8 @@ Start the server, except for `eval.py --check`. Then, from this repo:
 ```sh
 python3 eval.py --check     # download questions, validate the graders, no model needed
 python3 eval.py             # full run, about 20 minutes; finished items in results.jsonl are skipped
+python3 recheck.py          # rerun cut-off MMLU answers
+python3 regress.py new.jsonl    # ask the quality questions again, compare with results.jsonl
 python3 tune.py auto:4000 narrow:4000 auto:12000
 ```
 
@@ -58,9 +60,8 @@ Generated code runs under `sandbox-exec` with network, file writes and `/Users` 
 ## Files
 
 - `eval.py`, `recheck.py`: quality and speed evaluation, and the rerun of cut-off answers
-- `bench.py`: first smoke test
 - `tune.py`, `small.py`, `ladder.py`, `rows.py`: prompt reading speed and long-context tests
-- `regress.py`: compares wide prefill with the default, item by item
+- `regress.py`: compares the running server with the default results, item by item
 - `results.jsonl`, `results-wide.jsonl`: every answer, default and wide prefill
 - `pi/`: Pi settings
 - `logs/`: raw output
